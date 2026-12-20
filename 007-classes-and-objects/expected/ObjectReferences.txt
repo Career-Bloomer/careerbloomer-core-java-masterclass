@@ -1,0 +1,2 @@
+Original: 20
+Same object: true

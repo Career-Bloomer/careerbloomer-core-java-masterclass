@@ -10,3 +10,4 @@
 | 004 - Variables and Data Types | [Source](004-variables-and-data-types/) | [ZIP](004-variables-and-data-types/CoreJava-004-Code.zip) |
 | 005 - Operators and Control Statements | [Source](005-operators-and-control-statements/) | [ZIP](005-operators-and-control-statements/CoreJava-005-Code.zip) |
 | 006 - Arrays and Multidimensional Arrays | [Source](006-arrays-and-multidimensional-arrays/) | [ZIP](006-arrays-and-multidimensional-arrays/CoreJava-006-Code.zip) |
+| 007 - Classes and Objects | [Source](007-classes-and-objects/) | [ZIP](007-classes-and-objects/CoreJava-007-Code.zip) |

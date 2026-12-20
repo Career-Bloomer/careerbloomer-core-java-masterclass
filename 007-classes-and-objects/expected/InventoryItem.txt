@@ -1,0 +1,3 @@
+Pen: 17
+Book: 8
+Book can fulfill 10: false
