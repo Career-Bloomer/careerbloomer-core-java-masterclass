@@ -1,0 +1,3 @@
+Before: 37.5
+After quantity = 4: 37.5
+After recalculation: 50.0

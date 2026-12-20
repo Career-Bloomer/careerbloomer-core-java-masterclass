@@ -1,0 +1,5 @@
+Index 0: 12
+Index 1: 8
+Index 2: 15
+Index 3: 4
+Total: 39

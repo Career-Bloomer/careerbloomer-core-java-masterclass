@@ -1,0 +1,9 @@
+*.class
+.idea/
+*.iml
+out/
+.env
+.env.*
+*.wav
+*.mp4
+*.log

@@ -1,0 +1,28 @@
+Compiled from "RuntimeDiagnostics.java"
+public class RuntimeDiagnostics {
+  public RuntimeDiagnostics();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void main(java.lang.String[]);
+    Code:
+       0: invokestatic  #7                  // Method java/lang/Runtime.version:()Ljava/lang/Runtime$Version;
+       3: invokevirtual #13                 // Method java/lang/Runtime$Version.feature:()I
+       6: istore_1
+       7: getstatic     #19                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      10: iload_1
+      11: invokedynamic #25,  0             // InvokeDynamic #0:makeConcatWithConstants:(I)Ljava/lang/String;
+      16: invokevirtual #29                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      19: getstatic     #19                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      22: iload_1
+      23: bipush        21
+      25: if_icmplt     32
+      28: iconst_1
+      29: goto          33
+      32: iconst_0
+      33: invokedynamic #35,  0             // InvokeDynamic #1:makeConcatWithConstants:(Z)Ljava/lang/String;
+      38: invokevirtual #29                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      41: return
+}

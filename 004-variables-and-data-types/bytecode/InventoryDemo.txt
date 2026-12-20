@@ -1,0 +1,41 @@
+Compiled from "InventoryDemo.java"
+public class InventoryDemo {
+  public InventoryDemo();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void main(java.lang.String[]);
+    Code:
+       0: ldc           #7                  // String Notebook
+       2: astore_1
+       3: iconst_3
+       4: istore_2
+       5: ldc2_w        #9                  // double 12.5d
+       8: dstore_3
+       9: iconst_1
+      10: istore        5
+      12: iload_2
+      13: i2d
+      14: dload_3
+      15: dmul
+      16: dstore        6
+      18: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      21: aload_1
+      22: invokedynamic #17,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      27: invokevirtual #21                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      30: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      33: iload_2
+      34: invokedynamic #27,  0             // InvokeDynamic #1:makeConcatWithConstants:(I)Ljava/lang/String;
+      39: invokevirtual #21                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      42: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      45: dload         6
+      47: invokedynamic #30,  0             // InvokeDynamic #2:makeConcatWithConstants:(D)Ljava/lang/String;
+      52: invokevirtual #21                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      55: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      58: iload         5
+      60: invokedynamic #33,  0             // InvokeDynamic #3:makeConcatWithConstants:(Z)Ljava/lang/String;
+      65: invokevirtual #21                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      68: return
+}

@@ -1,0 +1,52 @@
+Compiled from "PrimitiveTypesDemo.java"
+public class PrimitiveTypesDemo {
+  public PrimitiveTypesDemo();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        100
+       2: istore_1
+       3: sipush        2000
+       6: istore_2
+       7: iconst_3
+       8: istore_3
+       9: ldc2_w        #7                  // long 8000000000l
+      12: lstore        4
+      14: ldc           #9                  // float 12.5f
+      16: fstore        6
+      18: ldc2_w        #10                 // double 12.5d
+      21: dstore        7
+      23: bipush        65
+      25: istore        9
+      27: iconst_1
+      28: istore        10
+      30: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      33: iload_1
+      34: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      37: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      40: iload_2
+      41: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      44: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      47: iload_3
+      48: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      51: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      54: lload         4
+      56: invokevirtual #24                 // Method java/io/PrintStream.println:(J)V
+      59: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      62: fload         6
+      64: invokevirtual #27                 // Method java/io/PrintStream.println:(F)V
+      67: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      70: dload         7
+      72: invokevirtual #30                 // Method java/io/PrintStream.println:(D)V
+      75: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      78: iload         9
+      80: invokevirtual #33                 // Method java/io/PrintStream.println:(C)V
+      83: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      86: iload         10
+      88: invokevirtual #36                 // Method java/io/PrintStream.println:(Z)V
+      91: return
+}

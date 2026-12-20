@@ -1,0 +1,2 @@
+Java feature: 21
+Java 21 compatible for this lab: true

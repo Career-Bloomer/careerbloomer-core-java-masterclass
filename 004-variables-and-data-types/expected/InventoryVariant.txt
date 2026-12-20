@@ -1,0 +1,4 @@
+Product: Notebook
+Quantity: 4
+Total: 50.0
+In stock: true

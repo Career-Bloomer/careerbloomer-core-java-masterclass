@@ -1,0 +1,2 @@
+Narrowed: 12
+Widened: 3.0

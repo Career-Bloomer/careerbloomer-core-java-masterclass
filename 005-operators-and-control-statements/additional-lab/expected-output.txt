@@ -1,0 +1,3 @@
+Accepted, remaining 5
+Accepted, remaining 1
+Rejected, remaining 1

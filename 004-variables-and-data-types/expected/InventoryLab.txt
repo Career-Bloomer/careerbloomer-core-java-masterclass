@@ -1,0 +1,3 @@
+Product: Notebook
+Remaining: 8
+Enough stock: true
