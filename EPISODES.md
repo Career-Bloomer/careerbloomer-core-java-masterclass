@@ -11,3 +11,6 @@
 | 005 - Operators and Control Statements | [Source](005-operators-and-control-statements/) | [ZIP](005-operators-and-control-statements/CoreJava-005-Code.zip) |
 | 006 - Arrays and Multidimensional Arrays | [Source](006-arrays-and-multidimensional-arrays/) | [ZIP](006-arrays-and-multidimensional-arrays/CoreJava-006-Code.zip) |
 | 007 - Classes and Objects | [Source](007-classes-and-objects/) | [ZIP](007-classes-and-objects/CoreJava-007-Code.zip) |
+| 008 - Constructors and Constructor Overloading | [Source](008-constructors-and-constructor-overloading/) | [ZIP](008-constructors-and-constructor-overloading/CoreJava-008-Code.zip) |
+| 009 - Encapsulation | [Source](009-encapsulation/) | [ZIP](009-encapsulation/CoreJava-009-Code.zip) |
+| 010 - Inheritance | [Source](010-inheritance/) | [ZIP](010-inheritance/CoreJava-010-Code.zip) |
