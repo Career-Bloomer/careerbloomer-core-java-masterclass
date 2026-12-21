@@ -19,3 +19,8 @@
 | 013 - Abstract Classes vs Interfaces | [Source](013-abstract-classes-vs-interfaces/) | [ZIP](013-abstract-classes-vs-interfaces/CoreJava-013-Code.zip) |
 | 014 - Method Overloading vs Overriding | [Source](014-method-overloading-vs-overriding/) | [ZIP](014-method-overloading-vs-overriding/CoreJava-014-Code.zip) |
 | 015 - Static, Final, This and Super | [Source](015-static-final-this-and-super/) | [ZIP](015-static-final-this-and-super/CoreJava-015-Code.zip) |
+| 016 - String, StringBuilder and StringBuffer | [Source](016-string-stringbuilder-and-stringbuffer/) | [ZIP](016-string-stringbuilder-and-stringbuffer/CoreJava-016-Code.zip) |
+| 017 - String Pool and Immutability | [Source](017-string-pool-and-immutability/) | [ZIP](017-string-pool-and-immutability/CoreJava-017-Code.zip) |
+| 018 - Exception Handling | [Source](018-exception-handling/) | [ZIP](018-exception-handling/CoreJava-018-Code.zip) |
+| 019 - Checked and Unchecked Exceptions | [Source](019-checked-and-unchecked-exceptions/) | [ZIP](019-checked-and-unchecked-exceptions/CoreJava-019-Code.zip) |
+| 020 - Collections Framework | [Source](020-collections-framework/) | [ZIP](020-collections-framework/CoreJava-020-Code.zip) |

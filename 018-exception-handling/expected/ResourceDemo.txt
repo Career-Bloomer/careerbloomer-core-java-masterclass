@@ -1,0 +1,2 @@
+30
+Resource scope ended

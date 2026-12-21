@@ -1,0 +1,4 @@
+Accepted: 12
+Not a number
+Positive quantity required
+Done
