@@ -1,0 +1,3 @@
+3
+[Pen, Book, Bag]
+[Bag, Book, Pen]

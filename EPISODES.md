@@ -24,3 +24,8 @@
 | 018 - Exception Handling | [Source](018-exception-handling/) | [ZIP](018-exception-handling/CoreJava-018-Code.zip) |
 | 019 - Checked and Unchecked Exceptions | [Source](019-checked-and-unchecked-exceptions/) | [ZIP](019-checked-and-unchecked-exceptions/CoreJava-019-Code.zip) |
 | 020 - Collections Framework | [Source](020-collections-framework/) | [ZIP](020-collections-framework/CoreJava-020-Code.zip) |
+| 021 - ArrayList vs LinkedList | [Source](021-arraylist-vs-linkedlist/) | [ZIP](021-arraylist-vs-linkedlist/CoreJava-021-Code.zip) |
+| 022 - HashSet, LinkedHashSet and TreeSet | [Source](022-hashset-linkedhashset-and-treeset/) | [ZIP](022-hashset-linkedhashset-and-treeset/CoreJava-022-Code.zip) |
+| 023 - HashMap Internal Working | [Source](023-hashmap-internal-working/) | [ZIP](023-hashmap-internal-working/CoreJava-023-Code.zip) |
+| 024 - ConcurrentHashMap Internal Working | [Source](024-concurrenthashmap-internal-working/) | [ZIP](024-concurrenthashmap-internal-working/CoreJava-024-Code.zip) |
+| 025 - Comparable vs Comparator | [Source](025-comparable-vs-comparator/) | [ZIP](025-comparable-vs-comparator/CoreJava-025-Code.zip) |
