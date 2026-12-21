@@ -1,0 +1,2 @@
+General payment
+Card payment

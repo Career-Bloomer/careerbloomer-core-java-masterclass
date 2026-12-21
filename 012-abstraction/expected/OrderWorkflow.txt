@@ -1,0 +1,3 @@
+Validate order
+Prepare pickup
+Order complete
