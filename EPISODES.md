@@ -29,3 +29,18 @@
 | 023 - HashMap Internal Working | [Source](023-hashmap-internal-working/) | [ZIP](023-hashmap-internal-working/CoreJava-023-Code.zip) |
 | 024 - ConcurrentHashMap Internal Working | [Source](024-concurrenthashmap-internal-working/) | [ZIP](024-concurrenthashmap-internal-working/CoreJava-024-Code.zip) |
 | 025 - Comparable vs Comparator | [Source](025-comparable-vs-comparator/) | [ZIP](025-comparable-vs-comparator/CoreJava-025-Code.zip) |
+| 026 - Java Generics | [Source](026-java-generics/) | [ZIP](026-java-generics/CoreJava-026-Code.zip) |
+| 027 - Lambda Expressions | [Source](027-lambda-expressions/) | [ZIP](027-lambda-expressions/CoreJava-027-Code.zip) |
+| 028 - Functional Interfaces | [Source](028-functional-interfaces/) | [ZIP](028-functional-interfaces/CoreJava-028-Code.zip) |
+| 029 - Stream API | [Source](029-stream-api/) | [ZIP](029-stream-api/CoreJava-029-Code.zip) |
+| 030 - Optional and Null Handling | [Source](030-optional-and-null-handling/) | [ZIP](030-optional-and-null-handling/CoreJava-030-Code.zip) |
+| 031 - Multithreading Fundamentals | [Source](031-multithreading-fundamentals/) | [ZIP](031-multithreading-fundamentals/CoreJava-031-Code.zip) |
+| 032 - Synchronization and Thread Safety | [Source](032-synchronization-and-thread-safety/) | [ZIP](032-synchronization-and-thread-safety/CoreJava-032-Code.zip) |
+| 033 - ExecutorService and Thread Pools | [Source](033-executorservice-and-thread-pools/) | [ZIP](033-executorservice-and-thread-pools/CoreJava-033-Code.zip) |
+| 034 - CompletableFuture and Asynchronous Programming | [Source](034-completablefuture-and-asynchronous-programming/) | [ZIP](034-completablefuture-and-asynchronous-programming/CoreJava-034-Code.zip) |
+| 035 - Virtual Threads in Java 21 | [Source](035-virtual-threads-in-java-21/) | [ZIP](035-virtual-threads-in-java-21/CoreJava-035-Code.zip) |
+| 036 - JVM Memory Architecture | [Source](036-jvm-memory-architecture/) | [ZIP](036-jvm-memory-architecture/CoreJava-036-Code.zip) |
+| 037 - Garbage Collection | [Source](037-garbage-collection/) | [ZIP](037-garbage-collection/CoreJava-037-Code.zip) |
+| 038 - Java File Handling and NIO.2 | [Source](038-java-file-handling-and-nio-2/) | [ZIP](038-java-file-handling-and-nio-2/CoreJava-038-Code.zip) |
+| 039 - Records, Sealed Classes and Pattern Matching | [Source](039-records-sealed-classes-and-pattern-matching/) | [ZIP](039-records-sealed-classes-and-pattern-matching/CoreJava-039-Code.zip) |
+| 040 - Java Best Practices and Practical Interview Scenarios | [Source](040-java-best-practices-and-practical-interview-scenarios/) | [ZIP](040-java-best-practices-and-practical-interview-scenarios/CoreJava-040-Code.zip) |
